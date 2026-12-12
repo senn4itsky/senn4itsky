@@ -36,5 +36,3 @@ Public projects are being indexed.
 </p>
 
 <a href="https://github.com/senn4itsky">GitHub</a>
-
-<p align="center"><sub>I9xy · Founder profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
