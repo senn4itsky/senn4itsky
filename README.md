@@ -26,7 +26,7 @@ Public projects are being indexed.
 ## Momentum
 
 <table>
-<tr><td align="center"><b>0</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>1</b><br/><sub>contributions</sub></td></tr>
+<tr><td align="center"><b>1</b><br/><sub>repo</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>1</b><br/><sub>contribution</sub></td></tr>
 </table>
 
 ## Start a conversation
